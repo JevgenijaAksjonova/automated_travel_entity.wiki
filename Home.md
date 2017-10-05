@@ -17,7 +17,8 @@ To connect remotely to the robot, you need to tell your computer that you wanna 
 ```bash
 export ROS_MASTER_URI=http://ip.to.robot:11311
 ```
-To check the connection run some ros stuff on the robot and type
+To check the connection, run some ros stuff on the robot and type
 ```bash
 rostopic list
 ```
+on the computer you are connecting from.
