@@ -12,3 +12,12 @@ from 2 to 3 = front: 7.5, back: 8.5
 ## Build
 if you have build problems try to remove the build folder
 
+## Remote connection
+To connect remotely to the robot, you need to tell your computer that you wanna use the roscore on the remote computer
+```bash
+export ROS_MASTER_URI=http://ip.to.robot:11311
+```
+To check the connection run some ros stuff on the robot and type
+```bash
+rostopic list
+```
