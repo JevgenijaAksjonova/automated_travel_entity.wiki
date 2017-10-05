@@ -22,3 +22,6 @@ To check the connection, run some ros stuff on the robot and type
 rostopic list
 ```
 on the computer you are connecting from.
+
+### Trouble shooting
+If you have problems with rviz crashing when viewing remotely, a reboot of the computer might help
