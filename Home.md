@@ -25,3 +25,6 @@ on the computer you are connecting from.
 
 ### Trouble shooting
 If you have problems with rviz crashing when viewing remotely, a reboot of the computer might help
+
+##Rviz
+Set decay time on lidar to something like 100 to get the "map" visualized in rviz!
