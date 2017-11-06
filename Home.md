@@ -1,5 +1,38 @@
 Welcome to the robotics wiki!
 
+# Installation
+
+## Keras
+
+1. Check Numpy install dir.
+```bash
+python
+```
+```python
+import numpy as np
+np.__file__
+```
+if it says anything else than `'/usr/local/lib/python2.7/dist-packages/numpy/__init__.pyc'` you will need to remove that numpy directory ie
+```bash
+sudo rm -rf /some/other/dir/python.2.7/dist-packages/numpy
+```
+When thet's done update numpy
+```bash
+sudo pip install numpy --upgrade
+```
+2. install six library
+```bash
+sudo pip install six --upgrade --target="/usr/lib/python2.7/dist-packages/"
+```
+3. install tensorflow
+```bash
+sudo -H pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
+```
+4. install keras
+```bash
+pip install keras
+```
+
 
 # DESIGN
 
