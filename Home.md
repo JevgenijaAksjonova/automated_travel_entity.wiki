@@ -38,7 +38,7 @@ sudo -H pip install keras
 5. install h5py
 To be able to load models from file
 ```bash
-sudo -H pip install h5py
+sudo apt install pyhon-h5py
 ```
 
 # DESIGN
