@@ -18,11 +18,11 @@ sudo rm -rf /some/other/dir/python.2.7/dist-packages/numpy
 ```
 When thet's done update numpy
 ```bash
-sudo pip install numpy --upgrade
+sudo -H pip install numpy --upgrade
 ```
 2. install six library
 ```bash
-sudo pip install six --upgrade --target="/usr/lib/python2.7/dist-packages/"
+sudo -H pip install six --upgrade --target="/usr/lib/python2.7/dist-packages/"
 ```
 3. install tensorflow
 ```bash
@@ -30,7 +30,7 @@ sudo -H pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cp
 ```
 4. install keras
 ```bash
-pip install keras
+sudo -H pip install keras
 ```
 
 
