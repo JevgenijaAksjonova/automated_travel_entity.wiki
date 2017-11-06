@@ -16,7 +16,7 @@ if it says anything else than `'/usr/local/lib/python2.7/dist-packages/numpy/__i
 ```bash
 sudo rm -rf /some/other/dir/python.2.7/dist-packages/numpy
 ```
-When thet's done update numpy
+When that's done update numpy
 ```bash
 sudo -H pip install numpy --upgrade
 ```
