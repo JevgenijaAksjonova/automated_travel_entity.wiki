@@ -3,6 +3,8 @@ Welcome to the robotics wiki!
 # Installation
 
 ## Keras
+These instructions are for the ubuntu 14.04.
+It assumes that you have run the setup script provided by the ras course
 
 1. Check Numpy install dir.
 ```bash
@@ -33,6 +35,11 @@ sudo -H pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cp
 sudo -H pip install keras
 ```
 
+5. install h5py
+To be able to load models from file
+```bash
+sudo -H pip install h5py
+```
 
 # DESIGN
 
